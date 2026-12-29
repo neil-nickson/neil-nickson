@@ -14,33 +14,33 @@
 
 ---
 
-## 🧑‍💻 About Me
+##  About Me
 
 I'm a Computer Science Engineering student specializing in **Artificial Intelligence and Machine Learning**, interested in developing intelligent systems and practical software solutions.
 
-- 🎓 Pursuing B.E. in Computer Science Engineering (AI & ML).
-- 🌬️ Former Intern at **NIWE – National Institute of Wind Energy**.
-- 📊 Experienced with renewable energy data processing and analysis.
-- 🤖 Interested in Machine Learning, Data Science, and predictive modelling.
-- 💻 Exploring software development, backend engineering, and databases.
-- 🧠 Passionate about algorithms, problem-solving, and intelligent systems.
-- 🔍 Open to internships, research opportunities, and technical collaborations.
+-  Pursuing B.E. in Computer Science Engineering (AI & ML).
+-  Former Intern at **NIWE – National Institute of Wind Energy**.
+-  Experienced with renewable energy data processing and analysis.
+-  Interested in Machine Learning, Data Science, and predictive modelling.
+-  Exploring software development, backend engineering, and databases.
+-  Passionate about algorithms, problem-solving, and intelligent systems.
+-  Open to internships, research opportunities, and technical collaborations.
 
 ---
 
-## 🔭 Currently Exploring
+##  Currently Exploring
 
-- 🤖 Machine Learning and predictive modelling
-- 📈 Data Science and statistical analysis
-- 🧮 Mathematical foundations of AI
-- 🌐 Backend development and API engineering
-- 🔌 IoT and intelligent systems
+-  Machine Learning and predictive modelling
+-  Data Science and statistical analysis
+-  Mathematical foundations of AI
+-  Backend development and API engineering
+-  IoT and intelligent systems
 
 ---
 
-## ⚙️ Tech Stack
+##  Tech Stack
 
-### 💻 Programming Languages
+###  Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -50,14 +50,14 @@ I'm a Computer Science Engineering student specializing in **Artificial Intellig
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![MikroTik](https://img.shields.io/badge/RouterOS%20Script-293239?style=for-the-badge&logo=mikrotik&logoColor=white)
 
-### 🤖 AI, ML & Data Science
+###  AI, ML & Data Science
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
 
-### 🌐 Development & Databases
+###  Development & Databases
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
@@ -70,13 +70,13 @@ I'm a Computer Science Engineering student specializing in **Artificial Intellig
 
 
 
-### ☁️ Cloud & Platforms
+###  Cloud & Platforms
 
 ![Oracle Cloud](https://img.shields.io/badge/Oracle%20Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
-### 🛠️ Tools & Platforms
+###  Tools & Platforms
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -85,7 +85,7 @@ I'm a Computer Science Engineering student specializing in **Artificial Intellig
 
 ---
 
-## 📊 GitHub Analytics
+##  GitHub Analytics
 
 <div align="center">
 
@@ -97,7 +97,7 @@ I'm a Computer Science Engineering student specializing in **Artificial Intellig
 
 ---
 
-## 🔥 Contribution Streak
+##  Contribution Streak
 
 <div align="center">
 
