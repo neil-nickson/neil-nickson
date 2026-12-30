@@ -85,18 +85,6 @@ I'm a Computer Science Engineering student specializing in **Artificial Intellig
 
 ---
 
-##  GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=neil-nickson&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Neil's GitHub statistics" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=neil-nickson&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
-
-</div>
-
----
-
 ##  Contribution Streak
 
 <div align="center">
