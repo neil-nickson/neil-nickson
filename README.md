@@ -16,7 +16,6 @@
 
 ##  About Me
 
-I'm a Computer Science Engineering student specializing in **Artificial Intelligence and Machine Learning**, interested in developing intelligent systems and practical software solutions.
 
 -  Pursuing B.E. in Computer Science Engineering (AI & ML).
 -  Former Intern at **NIWE – National Institute of Wind Energy**.
